@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "235575013507",
+    "project_id": "aleef-32f30",
+    "storage_bucket": "aleef-32f30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235575013507:android:c312cc690bc76589f7abb6",
+        "android_client_info": {
+          "package_name": "com.example.aleaf"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "235575013507-gi9ktuj66mq94jdks22crvs6vva7bu1k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aleaf",
+            "certificate_hash": "719fbcdba1f25798d303a75591bca41f6451c2f1"
+          }
+        },
+        {
+          "client_id": "235575013507-809aler0dttljmqsbk4k0akmnrp1ua7c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6mlfxMNLvmZ3YHaefVUumXH2iYulHIz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "235575013507-809aler0dttljmqsbk4k0akmnrp1ua7c.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "235575013507-4jf31oog6g98vvkh51vqvrt0jldhnnnh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aleaf"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
